@@ -43,6 +43,9 @@ jobs:
             npm install
           fi
 
+      - name: Verify patched plist compatibility
+        run: node --test scripts/security-plist-compatibility.test.mjs
+
       - name: Run Tests If Present
         run: npm run test --if-present
 

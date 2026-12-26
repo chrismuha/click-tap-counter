@@ -50,7 +50,8 @@
     "predist:mac:universal": "node ./scripts/prepare-build-output.cjs",
     "predist:win": "node ./scripts/prepare-build-output.cjs",
     "predist:linux": "node ./scripts/prepare-build-output.cjs",
-    "postclean": "node ./scripts/prepare-build-output.cjs"
+    "postclean": "node ./scripts/prepare-build-output.cjs",
+    "test": "node --test scripts/security-axios-compatibility.test.mjs"
   },
   "build": {
     "mac": {

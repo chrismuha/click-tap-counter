@@ -44,6 +44,13 @@ jobs:
             npm install
           fi
 
+      - name: Audit npm dependencies and verify security compatibility
+        env:
+          SECURITY_COMPATIBILITY_PROJECT: all
+        run: |
+          node --test .github/scripts/propose-npm-fixes.test.cjs
+          node .github/scripts/propose-npm-fixes.cjs --audit
+
       - name: Verify patched plist compatibility
         run: node --test scripts/security-plist-compatibility.test.mjs
 

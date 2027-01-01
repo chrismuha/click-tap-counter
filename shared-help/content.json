@@ -4,8 +4,12 @@
   "comingSoon": [],
   "usageTips": [
     {
+      "title": "Keyboard navigation",
+      "description": "Use Tab and Shift+Tab to move between controls. Keyboard focus uses a white inset ring with a dark backing so it remains visible on light and dark surfaces without being clipped by scrolling containers. Custom toggles, radio choices, file pickers and color pickers show focus on their visible frames. High-contrast mode uses the operating system’s Highlight color."
+    },
+    {
       "title": "User guide and release notes",
-      "description": "Keep using this app\u2019s existing guide and release notes for feature instructions and version history."
+      "description": "Keep using this app’s existing guide and release notes for feature instructions and version history."
     }
   ],
   "troubleshooting": []

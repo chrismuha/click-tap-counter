@@ -7,6 +7,7 @@
     <title>Clicks Per Minute Counter</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="./release-notes-view.css">
 </head>
 
 <body>
@@ -71,6 +72,8 @@
     <!-- Section: Script -->
     <script type="module" src="./renderer.js"></script>
 <script type="module" src="./shared-help/entry.js"></script>
+<button type="button" class="suite-release-launch" aria-haspopup="dialog" aria-controls="suite-release-dialog">Release Notes</button><dialog id="suite-release-dialog" class="suite-release-dialog" aria-labelledby="suite-release-title"><header><div><p>Click Tap Counter</p><h2 id="suite-release-title">What’s New</h2><p>Latest Version - 1.0.0 — TBD</p><p>Accessibility and support improvements.</p></div><button type="button" aria-label="Close release notes">Close</button></header><div class="suite-release-content"><section class="suite-release-category"><h3><span aria-hidden="true">⌨</span> Accessibility</h3><ul><li>Standardized keyboard focus with a white inset indicator, dark contrast backing, visible custom-control frames, and operating-system high-contrast colors.</li></ul></section><section class="suite-release-category"><h3><span aria-hidden="true">•</span> Help and support</h3><ul><li>Added a compact Bug Report button with a bug icon inside Help that opens the issue-report instructions and email template.</li><li>Added a Fixed section in Help Known issues with How we fixed it explanations and user-facing notes for completed fixes.</li></ul></section><section class="suite-release-category"><h3><span aria-hidden="true">•</span> Installer</h3><ul><li>Standardized the macOS installer with a gray background and a centered app, drag arrow, and Applications shortcut, using the standard mounted-drive icon and keeping layout metadata hidden even when Finder shows hidden files.</li></ul></section><section class="suite-release-category"><h3><span aria-hidden="true">•</span> Security</h3><ul><li>Updated Axios to fix fetch-signal cleanup and absolute-URL handling vulnerabilities while preserving local development readiness checks.</li></ul></section><h3>Version History</h3><details><summary>November 4, 2026 — Help access</summary><ul><li>Moved floating Help access to a compact right-edge tab above the bottom controls. Existing inline Help buttons remain available.</li><li>Updated the shared Help access guide while preserving Contact us, Report an issue, Known issues, Coming soon, and Tips &amp; troubleshooting.</li></ul></details><details><summary>October 7, 2026 — App Icon Framing</summary><ul><li>Match ProfitPulse’s macOS icon dimensions and placement before and after launch.</li><li>Keep source artwork separate so repeated builds do not accumulate padding.</li></ul></details></div></dialog>
+<script type="module" src="./release-notes-view.js"></script>
 </body>
 
 </html>

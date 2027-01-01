@@ -2,6 +2,11 @@
 
 ## 1.0.0 — TBD
 
+### Accessibility
+
+- Standardized keyboard focus with a white inset indicator, dark contrast backing, visible custom-control frames, and operating-system high-contrast colors.
+
+
 ### Help and support
 
 - Added a compact Bug Report button with a bug icon inside Help that opens the issue-report instructions and email template.

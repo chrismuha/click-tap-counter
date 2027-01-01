@@ -1,0 +1,13 @@
+dialog.suite-release-dialog { color-scheme: light dark; background: var(--panel-bg, Canvas); color: var(--fg, CanvasText); border: 2px solid GrayText; border-radius: 12px; padding: 0; width: min(760px, calc(100vw - 32px)); max-height: calc(100dvh - 40px); font: 12pt/1.6 system-ui, sans-serif; }
+dialog.suite-release-dialog::backdrop { background: rgb(0 0 0 / 65%); }
+.suite-release-dialog header { display:flex; align-items:start; gap:16px; padding:20px; border-bottom:1px solid GrayText; }
+.suite-release-dialog h2 { margin:0; font-size:20pt; }
+.suite-release-dialog h3 { font-size:14pt; }
+.suite-release-dialog button, .suite-release-launch { font:inherit; color:CanvasText; background:Canvas; border:1px solid GrayText; border-radius:8px; padding:8px 12px; cursor:pointer; }
+.suite-release-dialog header button { margin-left:auto; }
+.suite-release-content { padding:20px; }
+.suite-release-dialog summary { cursor:pointer; padding:8px; }
+.suite-release-launch { margin:8px; font:11pt system-ui,sans-serif; }
+@media print { .suite-release-launch,.suite-release-dialog { display:none!important; } }
+[data-theme="dark"] .suite-release-dialog { color-scheme:dark; background:#111; color:#fff; }
+[data-theme="light"] .suite-release-dialog { color-scheme:light; background:#fff; color:#111; }
